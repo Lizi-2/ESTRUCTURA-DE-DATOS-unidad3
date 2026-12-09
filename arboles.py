@@ -11,4 +11,7 @@ raiz.derecha = Nodo(20)
 print("Raiz: ",raiz.dato)
 print("Izquierda: ",raiz.izquierda.dato)
 print("Derecha: ",raiz.derecha.dato)
+
+#Lizette Vázquez Cortes 
+    
         
