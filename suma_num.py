@@ -109,3 +109,6 @@ def eliminar_vocales(texto):
     return eliminar_vocales(texto[1:])
   return texto[0] + eliminar_vocales(texto[1:])
 print(eliminar_vocales("python pro"))
+
+#Lizette Vázquez Cortes 
+    
