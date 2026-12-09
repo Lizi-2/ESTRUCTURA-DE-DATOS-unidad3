@@ -49,3 +49,6 @@ def potencia(base,exponente):
 b = int( input("Ingresa la base: "))
 e = int(input("Ingresa el exponente: "))
 print(potencia(b,e))
+
+#Lizette Vázquez Cortes 
+    
