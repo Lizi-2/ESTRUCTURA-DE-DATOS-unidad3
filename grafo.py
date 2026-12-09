@@ -23,3 +23,6 @@ agregar_arista("A","C")
 agregar_arista("B","D")
 agregar_arista("C","D")
 print(liz)
+
+#Lizette Vázquez Cortes 
+    
