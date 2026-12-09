@@ -30,3 +30,6 @@ for numero  in numeros:
     
 x = int(input("Ingresa el valor que deseas buscar: "))
 print(buscar(raiz,x))   
+
+#Lizette Vázquez Cortes 
+    
