@@ -38,4 +38,7 @@ inorden(raiz)
 print("\n El posorden es:")
 posorden(raiz)
 
+#Lizette Vázquez Cortes 
+    
+
 
